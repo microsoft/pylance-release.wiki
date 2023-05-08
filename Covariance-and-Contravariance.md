@@ -91,7 +91,7 @@ dog2 = Shepherd()
 do_action(dog2, bark)
 ```
 
-# Invariance
+## Invariance
 
 Invariance means you can only pass the exact same type for an object. Meaning if something takes a `Cat` and that something is invariant, you can't pass it an `Animal`.
 
