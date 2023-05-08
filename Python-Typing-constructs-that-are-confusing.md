@@ -49,8 +49,6 @@ TypeVars are like templates being declared outside of their usage. They're not i
 NewTypes are for enforcing an abstraction around another type. To make sure that that item is not just an alias.
 https://peps.python.org/pep-0484/#newtype-helper-function
 
-So TypeVars and NewTypes are for different use cases.
-
 For more information, see the [advanced type topic](https://microsoft.github.io/pyright/#/type-concepts-advanced?id=static-typing-advanced-topics) for Pyright.
 
 # Pseudo 'parameters' in functions
