@@ -43,17 +43,17 @@ Which if you think about it, makes sense. If you were passing a tuple of animals
 
 Contravariance is harder to understand. It goes 'down' the hierarchy tree. In python this happens for `Callable`.
 
+
+Suppose we had code like this:
+
 ```python
+T = TypeVar('T')
+
 def eat(a: Animal):
     pass
 
 def bark(d: Dog):
    pass
-```
-
-Suppose we had code like this:
-
-```python
 
 def do_action(animal: T, action: Callable[[T], None]):
     pass
@@ -66,3 +66,49 @@ do_action(dog1, bark)
 ```
 
 Intuitively it makes sense that would work, but what about this?
+
+```python
+do_action(dog1, eat)
+```
+
+That is allowed because the callable is contravariant in its arguments. Meaning if it takes an animal, you can pass it any subclass.
+
+This however would not be allowed:
+
+```python
+do_action(cat1, bark)
+```
+
+Because the bark function is a `Callable[[Dog], None]` and `Cat` is not contravariant with `Dog`. Meaning you can't go down from `Cat` to `Dog`.
+
+This would work though. 
+
+```python
+class Shepherd(Dog):
+    pass:
+
+dog2 = Shepherd()
+do_action(dog2, bark)
+```
+
+# Invariance
+
+Invariance means you can only pass the exact same type for an object. Meaning if something takes an `Animal` and that something is invariant, you can't pass it a `Cat`.
+
+Here's an example:
+
+```python
+cats: list[Cat] = [cat1, cat2, cat3]
+```
+
+This code would be an error, which seems obvious:
+```python
+cats.append(dog1)
+```
+but also this code is an error which is less obvious:
+```python
+iguana1 = Animal()
+cats.append(iguana1)
+```
+
+List is `invariant`. Meaning when you get a list of cats, it is guaranteed to only have cats in it.
