@@ -16,4 +16,4 @@ Here's a bunch of example issues that might be similar to your bug (which may pr
 - [Unpack operator doesn't find the correct type](https://github.com/microsoft/pylance-release/issues/3598)
 - [Variable cannot be used as a type](https://github.com/microsoft/pylance-release/issues/3155)
 
-`Pyright` also has [documentation](https://github.com/microsoft/pyright/blob/main/docs/type-concepts.md#generic-types) on this specific error that might help.
+`Pyright` also has [documentation](https://github.com/microsoft/pyright/blob/main/docs/type-concepts.md#type-assignability) on this specific error that might help.
