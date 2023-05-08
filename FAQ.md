@@ -9,11 +9,11 @@ Suggested fixes to common problems, garnered from the issues.
 
 Here's a bunch of example issues that might be similar to your bug (which may provide a resolution):
 
-['None' is unexpected in type](https://github.com/microsoft/pylance-release/issues/4270)
-[Cannot assign literals to a TypeVar even when it's the same](https://github.com/microsoft/pylance-release/issues/4112)
-[Union of types cannot be assigned to a specific type](https://github.com/microsoft/pylance-release/issues/3865)
-[Union cannot be used in a list](https://github.com/microsoft/pylance-release/issues/3624)
-[Unpack operator doesn't find the correct type](https://github.com/microsoft/pylance-release/issues/3598)
-[Variable cannot be used as a type](https://github.com/microsoft/pylance-release/issues/3155)
+- ['None' is unexpected in type](https://github.com/microsoft/pylance-release/issues/4270)
+- [Cannot assign literals to a TypeVar even when it's the same](https://github.com/microsoft/pylance-release/issues/4112)
+- [Union of types cannot be assigned to a specific type](https://github.com/microsoft/pylance-release/issues/3865)
+- [Union cannot be used in a list](https://github.com/microsoft/pylance-release/issues/3624)
+- [Unpack operator doesn't find the correct type](https://github.com/microsoft/pylance-release/issues/3598)
+- [Variable cannot be used as a type](https://github.com/microsoft/pylance-release/issues/3155)
 
 `Pyright` also has [documentation](https://github.com/microsoft/pyright/blob/main/docs/type-concepts.md#generic-types) on this specific error that might help.
