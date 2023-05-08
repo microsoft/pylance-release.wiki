@@ -52,10 +52,10 @@ https://peps.python.org/pep-0484/#newtype-helper-function
 For more information, see the [advanced type topic](https://microsoft.github.io/pyright/#/type-concepts-advanced?id=static-typing-advanced-topics) for Pyright.
 
 # Pseudo 'parameters' in functions
-https://peps.python.org/pep-0570/
+https://peps.python.org/pep-0570/#syntax-and-semantics
 
 ```python
-def foo(x: int, y: int, /, **kwargs):
+def foo(x: int, y: int, /, pos_or_keyword_arg, *, **kwargs):
     pass
 ```
 
