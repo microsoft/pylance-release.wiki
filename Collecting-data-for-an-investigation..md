@@ -6,6 +6,23 @@
 
 The output will be substantial, but having the full log will help people investigating what is happening
 
+* You can confirm you have the correct log by checking for entries such as the one below.
+
+```
+Search paths for file:///c%3A/repo/test
+  c:\repo\test
+  c:\repo\test\src
+  c:\repo\test\.venv
+  c:\repo\test\.venv\Lib\site-packages
+  
+Adding fs watcher for library directories:
+  file:///c%3A/repo/test/.venv
+  file:///c%3A/repo/test/.venv/Lib/site-packages
+  
+Adding fs watcher for directories:
+  file:///c%3A/repo/test
+```
+
 ## Collecting *.cpuprofiles
 
 1. Load the `Pylance extension` by either creating/opening a Python file or folder.
