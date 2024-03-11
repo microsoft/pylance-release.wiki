@@ -23,7 +23,7 @@ Adding fs watcher for directories:
   file:///c%3A/repo/test
 ```
 
-## Collecting *.cpuprofiles
+## Collecting *.cpuprofiles [`available in the coming weeks`]
 
 1. Load the `Pylance extension` by either creating/opening a Python file or folder.
 2. Select `"View: Toggle Output"` from the command palette (Ctrl+Shift+P on Windows/Linux, Command+Shift+P on macOS), and wait for the `"Python Language Server"` output pane to be created, logging the state `"Pylance language server XXX (pyright xxx) starting"`.
