@@ -1,0 +1,36 @@
+## Collecting Trace Logs
+
+1. Enable trace logging by adding `"python.analysis.logLevel": "Trace"` to your settings.json configuration file.
+2. Select `"View: Toggle Output"` from the command palette (Ctrl+Shift+P on Windows/Linux, Command+Shift+P on macOS), then select `"Python Language Server"` in the dropdown on the right.
+3. Copy the entire log starting with `"Pylance language server XXX (pyright xxx) starting"`
+
+The output will be substantial, but having the full log will help people investigating what is happening
+
+## Collecting *.cpuprofiles
+
+1. Load the `Pylance extension` by either creating/opening a Python file or folder.
+2. Select `"View: Toggle Output"` from the command palette (Ctrl+Shift+P on Windows/Linux, Command+Shift+P on macOS), and wait for the `"Python Language Server"` output pane to be created, logging the state `"Pylance language server XXX (pyright xxx) starting"`.
+
+![image](https://github.com/microsoft/pylance-release/assets/1333179/b745126e-ad40-40f3-842c-acadf3075f05)
+
+3. Wait for `VS Code` to `go idle` (no CPU time on VS Code).
+4. Select `"Pylance: Start profiling"` from the command palette.
+5. Reproduce the performance issue.
+6. Wait for `VS Code` to `go idle` (no CPU time on VS Code).
+7. Select `"Pylance: Stop profiling"` from the command palette.
+8. Go to the folder the message box showed.
+
+![image](https://github.com/microsoft/pylance-release/assets/1333179/597004b2-bab2-41a1-a066-b8d87f0bad65)
+
+9. Select all `*.cpuprofile` files in the folder.
+10. Provide those files to Pylance, such as attaching them to an issue.
+
+* If you believe it is an indexing issue, one should:
+
+1. Start `pylance extension` with `"python.analysis.indexing": false` and
+2. Then perform `steps 1~4`, change `"python.analysis.indexing": true` in `settings.json` and save.
+4. Then perform `steps 6~10`.
+
+* `"Pylance: Stop profiling"` will generate `cpuprofile` files for each `worker thread`. Having all of them will help those investigating the performance issue.
+
+* If you encounter an `Out of Memory (OOM)` error because the reproduction step is too large, use `"python.analysis.nodeExecutable"` to allocate more memory to the `Pylance extension`.
