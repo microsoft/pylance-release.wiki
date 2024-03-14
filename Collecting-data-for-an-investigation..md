@@ -33,7 +33,8 @@ Adding fs watcher for directories:
 
 3. Wait for `VS Code` to `go idle` (no CPU time on VS Code).
 4. Select `"Pylance: Start profiling"` from the command palette.
-5. Reproduce the performance issue.
+5. Reproduce the performance issue. 
+- when reproducing, please ensure it's as short as possible, containing only the performance issue observed, to avoid unnecessary noise and make identifying issues easier, if not impossible.
 6. Wait for `VS Code` to `go idle` (no CPU time on VS Code).
 7. Select `"Pylance: Stop profiling"` from the command palette.
 8. Go to the folder the message box showed.
