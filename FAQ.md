@@ -2,8 +2,9 @@ Suggested fixes to common problems, garnered from the issues.
 
 ## Packages are not found when using editable installs
 
-`setuptools` recently added support for [PEP 660](https://peps.python.org/pep-0660), which breaks a lot of tools that do static analysis, including `pyright` and `pylance`. The `setuptools` docs have instructions on how, for the time being, you can [replicate the legacy behavior](https://setuptools.pypa.io/en/latest/userguide/development_mode.html#legacy-behavior). Using [strict mode](https://setuptools.pypa.io/en/latest/userguide/development_mode.html#strict-editable-installs) is another option.
+If you want to use static analysis tools with an editable install, you should configure the editable install to use `.pth` files that contain file paths rather than executable lines (prefixed with `import`) that install import hooks.
 
+For more details, see https://microsoft.github.io/pyright/#/import-resolution?id=editable-installs.
 
 ## Type "foo" cannot be assigned to type "bar"
 
