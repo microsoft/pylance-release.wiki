@@ -4,7 +4,7 @@ Suggested fixes to common problems, garnered from the issues.
 
 If you want to use static analysis tools with an editable install, you should configure the editable install to use `.pth` files that contain file paths rather than executable lines (prefixed with `import`) that install import hooks.
 
-For more details, see https://microsoft.github.io/pyright/#/import-resolution?id=editable-installs.
+For more details, see [Pyright's editable install documentation](https://microsoft.github.io/pyright/#/import-resolution?id=editable-installs).
 
 ## Type "foo" cannot be assigned to type "bar"
 
