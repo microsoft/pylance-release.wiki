@@ -23,6 +23,8 @@ Adding fs watcher for directories:
   file:///c%3A/repo/test
 ```
 
+You can also save the log by using the Pylance: Start Logging and Pylance: Stop Logging commands. Simply start logging, perform your repro, stop logging, and then share the saved log file with us.
+
 ## Collecting *.cpuprofiles 
 [available in `2024.3.100` and after]
 
