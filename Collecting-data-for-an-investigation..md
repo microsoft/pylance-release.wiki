@@ -26,6 +26,13 @@ Adding fs watcher for directories:
 ## Collecting Trace Logs Using Commands
 You can also save the log by using the `Pylance: Start Logging` and `Pylance: Stop Logging` commands. Simply `start logging`, perform your repro, `stop logging`, and then share the saved log file with us.
 
+## Collecting type evaluation related data in the log
+1. set `python.analysis.logLeve` to `Trace`
+2. set `python.analysis.logTypeEvaluationTime` to `true`
+3. set `python.analysis.typeEvaluationTimeThreshold` to `500`
+
+this will include type evaluation related data to the log. this data is quite large so it should be only included when needed.
+
 ## Collecting *.cpuprofiles 
 [available in `2024.3.100` and after]
 
