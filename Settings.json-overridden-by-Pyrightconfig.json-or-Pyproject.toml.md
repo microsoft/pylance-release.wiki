@@ -4,18 +4,18 @@ Pylance uses something called [Pyright](https://microsoft.github.io/pyright/#/) 
 
 These settings include:
 
-- 'python.analysis.typeshedPaths',
-- 'python.analysis.extraPaths',
-- 'python.analysis.autoSearchPaths',
-- 'python.analysis.useLibraryCodeForTypes',
-- 'python.analysis.stubPath',
-- 'python.analysis.include',
-- 'python.analysis.exclude',
-- 'python.analysis.ignore',
-- 'python.analysis.typeCheckingMode',
-- 'python.analysis.diagnosticSeverityOverrides',
-- 'python.analysis.diagnosticBooleanOverrides',
-- 'python.analysis.venvPath',
+- python.analysis.autoSearchPaths
+- python.analysis.diagnosticBooleanOverrides
+- python.analysis.diagnosticSeverityOverrides
+- python.analysis.exclude
+- python.analysis.extraPaths
+- python.analysis.ignore
+- python.analysis.include
+- python.analysis.stubPath
+- python.analysis.typeCheckingMode
+- python.analysis.typeshedPaths
+- python.analysis.useLibraryCodeForTypes
+- python.analysis.venvPath
 
 ## Not overridable
 
