@@ -6,6 +6,7 @@ Depending on your use case, there are a few options to improve your experience w
 - [Disable specific Pylance features](#disable-specific-pylance-features)
 - [Manually configure your workspace ](#manually-configure-your-workspace)
 - [Set up mono repos for use in VS Code](#set-up-mono-repos-for-use-in-vs-code) 
+- [Use Light Language Server Mode](#use-light-language-server-mode) 
 
 # Open a sub-folder 
 If you open a large parent folder but find yourself mostly working on a specific part of your project under a subfolder, consider making that subfolder your workspace by opening it in VS Code, instead of the parent folder. Opening a subfolder can simplify Pylance's task by reducing its scope to only relevant files. 
@@ -83,3 +84,8 @@ By default, Pylance auto detects third party packages through the PYTHONPATH env
 # Set up mono repos for use in VS Code
 If you are working with a mono repo, consider setting it up in VS Code by following this set-up guide: https://github.com/microsoft/vscode-python/wiki/Mono-Repo-Set%E2%80%90up-Guide
 
+# Use Light Language Server Mode
+
+If you are working with a large number of Python script files or prefer to use Visual Studio Code as a lightweight text editor with some basic Python IntelliSense features like code completion and hover information, you can configure Pylance to operate in "light" language server mode. This mode turns off resource-intensive features, effectively turning it into a more performance-friendly tool for large projects, **with some sacrifice of functionality**.
+
+For more details, refer to the [Pylance Settings and Customization](https://github.com/microsoft/pylance-release/blob/main/README.md#settings-and-customization) documentation.
