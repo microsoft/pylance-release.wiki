@@ -15,7 +15,6 @@ These settings include:
 - python.analysis.typeCheckingMode
 - python.analysis.typeshedPaths
 - python.analysis.useLibraryCodeForTypes
-- python.analysis.venvPath
 
 ## Not overridable
 
