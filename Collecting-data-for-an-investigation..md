@@ -27,7 +27,7 @@ Adding fs watcher for directories:
 You can also save the log by using the `Pylance: Start Logging` and `Pylance: Stop Logging` commands. Simply `start logging`, perform your repro, `stop logging`, and then share the saved log file with us.
 
 ## Collecting type evaluation related data in the log
-1. set `python.analysis.logLeve` to `Trace`
+1. set `python.analysis.logLevel` to `Trace`
 2. set `python.analysis.logTypeEvaluationTime` to `true`
 3. set `python.analysis.typeEvaluationTimeThreshold` to `500`
 
