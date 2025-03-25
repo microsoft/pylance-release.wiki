@@ -26,6 +26,24 @@ Adding fs watcher for directories:
 ## Collecting Trace Logs Using Commands
 You can also save the log by using the `Pylance: Start Logging` and `Pylance: Stop Logging` commands. Simply `start logging`, perform your repro, `stop logging`, and then share the saved log file with us.
 
+
+## Automatic Log Upload Using Report Issue Command
+When you encounter an issue with Pylance and need to report it, the extension can automatically upload your logs to GitHub. Here’s how the process works:
+
+1. Add `"python.analysis.logLevel": "Trace"` to your settings.json configuration file.
+* Ensure trace logging is enabled before proceeding with reproduction.
+
+2. Select `"Pylance: Report Issue"` from the command palette (Ctrl+Shift+P on Windows/Linux, Command+Shift+P on macOS).
+
+* If the log size exceeds issue size limit(65K), Pylance will prompt you for consent to upload the log as a blob to GitHub.
+
+> You will see a message to consent or decline.
+> If you consent, Pylance will upload the log to a GitHub blob and attach the SHA of the log to the issue.
+> If you decline, the log will be truncated and shown in the issue reporter board.
+
+3. Fill in required repro steps then click `Create on Github` button
+
+
 ## Collecting type evaluation related data in the log
 1. set `python.analysis.logLevel` to `Trace`
 2. set `python.analysis.logTypeEvaluationTime` to `true`
