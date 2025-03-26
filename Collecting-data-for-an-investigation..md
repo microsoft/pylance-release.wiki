@@ -28,6 +28,8 @@ You can also save the log by using the `Pylance: Start Logging` and `Pylance: St
 
 
 ## Automatic Log Upload Using Report Issue Command
+[available in `2025.4.1` and after]
+
 When you encounter an issue with Pylance and need to report it, the extension can automatically upload your logs to GitHub. Here’s how the process works:
 
 1. Add `"python.analysis.logLevel": "Trace"` to your settings.json configuration file.
