@@ -83,3 +83,50 @@ this will include type evaluation related data to the log. this data is quite la
 * `"Pylance: Stop profiling"` will generate `cpuprofile` files for each `worker thread`. Having all of them will help those investigating the performance issue.
 
 * If you encounter an `Out of Memory (OOM)` error because the reproduction step is too large, use `"python.analysis.nodeExecutable"` to allocate more memory to the `Pylance extension`.
+
+# How to retrieve logs from a blob?
+
+This guide explains how to use a SHA value to form a GET request to the GitHub API, retrieve the "content" field, and decode it.
+
+**1. Identify the SHA:**
+
+* Example SHA: `99787ed45a7080781306fb8204913ca2c5c46f17`
+
+**2. Form the GET Request:**
+
+* Replace `{sha}` with the appropriate values.
+* `GET https://api.github.com/repos/microsoft/pylance-release/git/blobs/{sha} HTTP/1.1`
+* No Authorization is needed
+
+**3. Use a tool like curl, Postman, or VS Code's REST Client extension to send the GET request.**
+
+* The response will include a JSON object with a content field
+
+```
+{
+  "sha": "99787ed45a7080781306fb8204913ca2c5c46f17",
+  "node_id": "MDQ6QmxvYjI2NTkwMjYyNTo5OTc4N2VkNDVhNzA4MDc4MTMwNmZiODIwNDkxM2NhMmM1YzQ2ZjE3",
+  "size": 179617,
+  "url": "https://api.github.com/repos/microsoft/pylance-release/git/blobs/99787ed45a7080781306fb8204913ca2c5c46f17",
+  "content": THISISENCODEDSTRING
+}
+```
+
+**4. Decode the Content:**
+
+The content field is Base64-encoded. 
+Here is a python script to decode it. or ask your favoriate AI to do so :)
+
+```
+import base64
+
+# Base64 encoded string
+encoded_string = """THISISENCODEDSTRING"""
+# Decode the base64 string
+decoded_bytes = base64.b64decode(encoded_string + '==')
+decoded_string = decoded_bytes.decode('utf-8')
+
+print(decoded_string)
+```
+
+
