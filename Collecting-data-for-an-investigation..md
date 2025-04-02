@@ -39,7 +39,7 @@ When you encounter an issue with Pylance and need to report it, the extension ca
 
 * If the log size exceeds issue size limit(65K), Pylance will prompt you for consent to upload the log as a blob to GitHub.
 
-> You will see a message asking for consent or a decline.
+> You will see a message asking for consent or a decline.\
 > If you consent, Pylance will upload the log to a GitHub blob and attach the SHA of the log to the issue. [How to retrieve logs from a blob?](https://github.com/microsoft/pylance-release/wiki/Collecting-data-for-an-investigation.#how-to-retrieve-logs-from-a-blob)\
 > If you decline, the log will be truncated and shown in the issue reporter board.
 
