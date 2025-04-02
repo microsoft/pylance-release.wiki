@@ -39,11 +39,11 @@ When you encounter an issue with Pylance and need to report it, the extension ca
 
 * If the log size exceeds issue size limit(65K), Pylance will prompt you for consent to upload the log as a blob to GitHub.
 
-> You will see a message to consent or decline.
-> If you consent, Pylance will upload the log to a GitHub blob and attach the SHA of the log to the issue.
+> You will see a message asking for consent or a decline.
+> If you consent, Pylance will upload the log to a GitHub blob and attach the SHA of the log to the issue. [How to retrieve logs from a blob?](https://github.com/microsoft/pylance-release/wiki/Collecting-data-for-an-investigation.#how-to-retrieve-logs-from-a-blob)\
 > If you decline, the log will be truncated and shown in the issue reporter board.
 
-3. Fill in required repro steps then click `Create on Github` button
+3. Fill in the required repro steps, then click `Create on Github` button
 
 
 ## Collecting type evaluation related data in the log
@@ -84,7 +84,7 @@ this will include type evaluation related data to the log. this data is quite la
 
 * If you encounter an `Out of Memory (OOM)` error because the reproduction step is too large, use `"python.analysis.nodeExecutable"` to allocate more memory to the `Pylance extension`.
 
-# How to retrieve logs from a blob?
+## How to retrieve logs from a blob?
 
 This guide explains how to use a SHA value to form a GET request to the GitHub API, retrieve the "content" field, and decode it.
 
